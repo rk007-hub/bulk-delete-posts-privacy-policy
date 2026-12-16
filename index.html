@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bulk Delete Posts for Facebook — Privacy Policy</title>
+    <title>Bulk Delete For Facebook — Privacy Policy</title>
     <style>
       body {
         margin: 0;
@@ -52,7 +52,10 @@
   <body>
     <main>
       <h1>Privacy Policy</h1>
-      <p class="updated">Bulk Delete Posts for Facebook™ — last updated 23 September 2026</p>
+      <p class="updated">
+        Bulk Delete For Facebook™ - Posts, Comments, Likes and Messages — last updated 15 December
+        2026
+      </p>
 
       <p class="lede">
         <strong
@@ -64,23 +67,58 @@
       <section>
         <h2>What the extension accesses</h2>
         <p>
-          <strong>Facebook page content</strong>, in your own browser, only while you actively run
-          the tool on <code>facebook.com</code>. It reads post text and dates visible in your own
-          Activity Log — including posts by others that appear there (such as a friend's message on
-          your wall) — only to classify them and act on your instruction. It never reads anything
-          outside your own Activity Log.
+          Only in your own browser, only on <code>facebook.com</code>, and only while you actively
+          use the tool there:
         </p>
+        <ul>
+          <li>
+            <strong>Your Activity Log:</strong> the text and dates of your posts, comments, replies,
+            likes and reactions shown there, including posts by others that appear in it (such as a
+            friend's message on your wall). It reads them only to list them for you and act on your
+            instruction.
+          </li>
+          <li>
+            <strong>Messenger (<code>facebook.com/messages</code>):</strong> the names, last-message
+            snippets and ages in your chat list; and, in the chat you have open, each message's
+            sender, text and date. It reads them only to list the chats or your own messages for you
+            and act on your instruction.
+          </li>
+        </ul>
+        <p>It never reads anything outside these Facebook pages.</p>
       </section>
 
       <section>
-        <h2>What deletion means</h2>
+        <h2>What each action means</h2>
+        <ul>
+          <li>
+            <strong>Move posts to Trash</strong> (the default for your own posts): they go to
+            Facebook's own Trash and are recoverable there for 30 days.
+          </li>
+          <li>
+            <strong>Permanently delete</strong> a small set of wall posts Trash can't reach (for
+            example, a friend's post on your wall): off by default, with its own confirmation that
+            says plainly this cannot be undone.
+          </li>
+          <li>
+            <strong>Hide from profile:</strong> nothing is deleted, and Facebook's "Add to profile"
+            undoes it.
+          </li>
+          <li>
+            <strong>Comments and replies</strong> are deleted for good;
+            <strong>likes and reactions</strong> are removed.
+          </li>
+          <li>
+            <strong>Delete Messenger chats:</strong> removes your copy of the conversation only; the
+            other person keeps theirs. This cannot be undone.
+          </li>
+          <li>
+            <strong>Unsend my messages:</strong> removes your own messages for everyone in that
+            chat; the other person may see that a message was unsent. This cannot be undone.
+          </li>
+        </ul>
         <p>
-          By default, deleted posts go to Facebook's own Trash and are recoverable there for 30
-          days. A small number of posts (for example, a friend's post on your wall, or your own post
-          on someone else's wall) aren't in Facebook's Trash system at all. For those, the extension
-          offers a separate, off-by-default option to delete them permanently — it is never on
-          unless you turn it on, and it asks for its own explicit confirmation that says plainly:
-          this cannot be undone.
+          Every action that cannot be undone needs its own opt-in tick and a confirmation that says
+          so.
         </p>
       </section>
 
@@ -96,7 +134,12 @@
         <h2>What is stored (locally, on your device)</h2>
         <ul>
           <li>Your settings (deletion speed, advanced delay).</li>
-          <li>Progress of the current run, so it can resume after a reload or crash.</li>
+          <li>
+            Progress of the current run, so it can resume after a reload or crash. This includes the
+            run's list of what to act on, which can contain short snippets such as post text, chat
+            names or the first words of a message, and a log you can copy for a bug report. It is
+            replaced by the next run and removed when you discard a run.
+          </li>
           <li>
             A lifetime counter of how many posts you've deleted on the free tier, and a random
             install identifier.
